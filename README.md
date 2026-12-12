@@ -1,4 +1,4 @@
-# Anakata
+# Anakata - by mainbc
 
 An esoteric, C-like programming language whose memory is four-dimensional.
 
